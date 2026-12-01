@@ -1,4 +1,0 @@
-flask
-pymupdf
-python-docx
-scikit-learn
